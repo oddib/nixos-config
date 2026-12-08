@@ -8,7 +8,7 @@
         plugins = [
           "github.com/caddy-dns/cloudflare@v0.2.2"
         ];
-        hash = "sha256-UPd4CWjm8Cq5EZ9OkBCglE23hD8+przFBSw8Ey6zMz8=";
+        hash = "sha256-+cxpEgSBt1CHSd6TppCMmvZVZEUkJrBF0fpnKcEfhbs=";
       };
       globalConfig = ''
         acme_dns cloudflare {$CLOUDFLARE_API_KEY}
