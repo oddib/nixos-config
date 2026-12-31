@@ -1,7 +1,7 @@
 {
   flake.modules.homeManager.vscode = {pkgs, ...}: let
     sharedUserSettings = {
-      "extensions.autoUpdate" = false;
+      "extensions.autoUpdate" = "off";
       "files.autoSave" = "afterDelay";
       "git.confirmSync" = false;
       "git.enableSmartCommit" = true;
